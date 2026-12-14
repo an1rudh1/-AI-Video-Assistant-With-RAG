@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# generated files
+downloades/
+vector_db/
+*.wav
+*.mp3
+*.mp4
+
+# mac
+.DS_Storetranscript.txt
